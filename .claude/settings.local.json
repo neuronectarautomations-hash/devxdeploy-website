@@ -1,7 +1,18 @@
 {
+  "provider": "openai",
+  "baseUrl": "https://openrouter.ai/api/v1",
+  "apiKey": "${sk-or-v1-2daa50e6724d9473c70cdfa549065768393b6e94b089baca268c4ac2aa220cb4Y}",
+  "model": "deepseek/deepseek-chat",
+
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest *)"
+      "Bash(npx create-next-app@latest *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(taskkill *)"
     ]
   }
 }
